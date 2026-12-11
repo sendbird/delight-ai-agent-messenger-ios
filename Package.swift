@@ -2,24 +2,24 @@
 import PackageDescription
 
 let package = Package(
-    name: "SendbirdAIAgentMessenger",
+    name: "DelightAIAgentMessenger",
     platforms: [.iOS(.v15)],
     products: [
-        .library(name: "SendbirdAIAgentMessenger", targets: ["SendbirdAIAgentMessenger"])
+        .library(name: "DelightAIAgentMessenger", targets: ["DelightAIAgentMessenger"])
     ],
     dependencies: [
         .package(url: "https://github.com/sendbird/sendbird-ios-distribution", exact: "1.0.5")
     ],
     targets: [
         .binaryTarget(
-            name: "SendbirdAIAgentCore",
-            url: "https://github.com/sendbird/delight-ai-agent-messenger-ios/releases/download/2.0.0-beta.1/SendbirdAIAgentCore.xcframework.zip",
-            checksum: "f98b83202bcde4e07d98da3637f0d9af4446f2ae3923308e95809dc95edd4298"
+            name: "DelightAIAgentCore",
+            url: "https://github.com/sendbird/delight-ai-agent-messenger-ios/releases/download/2.0.0-beta.2/DelightAIAgentCore.xcframework.zip",
+            checksum: "815b56c408fec37be61cd1c64e2011ad9e8fbd999597516391aff689e3761479"
         ),
         .target(
-            name: "SendbirdAIAgentMessenger",
+            name: "DelightAIAgentMessenger",
             dependencies: [
-                .target(name: "SendbirdAIAgentCore"),
+                .target(name: "DelightAIAgentCore"),
                 .product(name: "SendbirdMarkdownUI", package: "sendbird-ios-distribution"),
                 .product(name: "SendbirdNetworkImage", package: "sendbird-ios-distribution"),
                 .product(name: "MessageTemplateRenderer", package: "sendbird-ios-distribution"),
