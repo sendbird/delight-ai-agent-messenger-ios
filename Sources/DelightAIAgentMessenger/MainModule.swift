@@ -1,19 +1,19 @@
 //
 //  MainModule.swift
-//  SendbirdAIAgentMessenger
+//  DelightAIAgentMessenger
 //
 //  Created by Tez Park on 3/22/25.
 //
 
 import Foundation
 
-@_spi(SendbirdInternal) import SendbirdAIAgentCore
-@_exported import SendbirdAIAgentCore
+@_spi(DelightInternal) import DelightAIAgentCore
+@_exported import DelightAIAgentCore
 
 public extension AIAgentMessenger {
     /// Initializes the AIAgentMessenger.
     /// - Parameters:
-    ///  - appId: The Sendbird application ID.
+    ///  - appId: The application ID.
     ///  - paramsBuilder: An optional builder for initialization parameters.
     /// - Throws: When the app ID is empty or a host is invalid.
     ///
